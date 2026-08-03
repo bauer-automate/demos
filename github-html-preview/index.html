@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GitHub HTML Preview — Certification Test Page</title>
+<style>
+  :root {
+    --ba-primary: #5d2f8f;
+    --ba-primary-deep: #3f1f66;
+    --ba-purple-95: #f5f0fa;
+    --ba-purple-80: #d9c7ec;
+    --ba-purple-50: #8657b0;
+    --ba-near-black: #0a000f;
+    --ba-font-heading: "Montserrat", "Segoe UI Semibold", "Helvetica Neue", Arial, sans-serif;
+    --ba-font-body: "Roboto", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    --ba-radius: 8px;
+    --ba-radius-pill: 9999px;
+  }
+  body {
+    font-family: var(--ba-font-body);
+    color: var(--ba-near-black);
+    background: var(--ba-purple-95);
+    max-width: 640px;
+    margin: 3rem auto;
+    padding: 0 1.5rem 3rem;
+    line-height: 1.6;
+  }
+  h1, h2 { font-family: var(--ba-font-heading); color: var(--ba-primary-deep); }
+  .card {
+    background: #fff;
+    border: 1px solid var(--ba-purple-80);
+    border-radius: var(--ba-radius);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+  }
+  .ba-btn {
+    font-family: var(--ba-font-body);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 20px;
+    border: none;
+    border-radius: var(--ba-radius-pill);
+    background: var(--ba-primary);
+    color: #fff;
+    cursor: pointer;
+  }
+  .ba-btn:hover, .ba-btn:focus-visible { background: var(--ba-primary-deep); }
+  .ba-btn-outline {
+    font-family: var(--ba-font-body);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 7px 19px;
+    border: 1px solid var(--ba-primary);
+    border-radius: var(--ba-radius-pill);
+    background: transparent;
+    color: var(--ba-primary);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .ba-btn-outline:hover, .ba-btn-outline:focus-visible { background: var(--ba-purple-95); }
+  dialog {
+    border: 1px solid var(--ba-purple-80);
+    border-radius: var(--ba-radius);
+    padding: 1.5rem;
+    max-width: 320px;
+    font-family: var(--ba-font-body);
+  }
+  dialog::backdrop { background: rgba(10, 0, 15, 0.4); }
+  dialog h2 { margin-top: 0; font-size: 1.1rem; }
+  .ba-footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--ba-purple-80);
+    font-size: 12px;
+    color: var(--ba-purple-50);
+    text-align: center;
+  }
+  .ba-footer a { color: var(--ba-primary); text-decoration: none; font-weight: 600; }
+  .ba-footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <h1>This is a rendered preview, not source code</h1>
+  <p>
+    If you're reading this as a styled page instead of raw HTML text, the
+    <strong>GitHub HTML Preview</strong> extension's Preview button is
+    working as described in its store listing.
+  </p>
+
+  <div class="card">
+    <p>
+      Everything on this page — the layout, the purple accent color, and the
+      button below — comes from this file's own CSS and JavaScript, running
+      live inside the extension's sandbox, not just displayed as text.
+    </p>
+    <button class="ba-btn" id="open-dialog" type="button">Open test popup</button>
+  </div>
+
+  <dialog id="demo-dialog">
+    <h2>It's alive</h2>
+    <p>This dialog opened because a script inside the previewed page just ran. Closing it works the same way.</p>
+    <button class="ba-btn" id="close-dialog" type="button">Close</button>
+  </dialog>
+
+  <p>
+    Click the extension's toolbar button again (now labeled
+    <strong>Code</strong>) to switch back to this same file's raw source.
+  </p>
+
+  <p style="text-align: center; margin-top: 2rem;">
+    <a class="ba-btn-outline" href="https://support.bauerautomate.com/" target="_blank" rel="noopener">Need help? Visit Support</a>
+  </p>
+
+  <footer class="ba-footer">
+    by <a href="https://bauerautomate.com" target="_blank" rel="noopener">bauerautomate.com</a>
+  </footer>
+
+  <script>
+    const dialog = document.getElementById('demo-dialog');
+    document.getElementById('open-dialog').addEventListener('click', () => {
+      dialog.showModal();
+    });
+    document.getElementById('close-dialog').addEventListener('click', () => {
+      dialog.close();
+    });
+  </script>
+</body>
+</html>
