@@ -1,0 +1,8 @@
+# .github/CODEOWNERS
+#
+# Names who must approve a pull request, by path. Each line is a path pattern followed by
+# one or more @handles. A later matching line overrides an earlier one, so keep broad
+# lines at the top.
+
+# Everything, by default: the person accountable for this repo.
+* @ryley-bauer
